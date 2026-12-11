@@ -6,4 +6,4 @@ I'm a **mobile software developer** specializing in **Android and KMP developmen
 * 🔭 I'm currently working on a **weather application**
 * 🧩 Sudoku is my favorite logic game
 * 🌐 Visit my website: [phelela.com](https://phelela.com)
-* 📫 Reach me at **[kkatarinasvabik@gmail.com](mailto:katarinasvabik@gmail.com)**
+* 📫 Reach me at **[katarinasvabik@gmail.com](mailto:katarinasvabik@gmail.com)**
